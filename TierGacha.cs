@@ -57,7 +57,7 @@ namespace Oxide.Plugins
             ["revolver.hc"] = "ハイキャリバー・リボルバー",
             ["smg.2"] = "カスタムSMG",
             ["rocket.launcher"] = "ロケットランチャー",
-            ["homingmissile.launcher"] = "ホーミングミサイルランチャー"
+            ["homingmissile.launcher"] = "ホーミングミサイルランチャー",
 
             // 弾薬系表示名
             ["ammo.rifle"] = "5.56ライフル弾",
